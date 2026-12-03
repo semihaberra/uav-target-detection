@@ -1,0 +1,18 @@
+# Veri seti ve eğitim çıktıları (takıma ait, paylaşılmıyor)
+dataset/
+runs/
+
+# Model ağırlıkları
+*.pt
+*_ncnn_model/
+*.ncnn.bin
+*.ncnn.param
+
+# Diğer
+*.zip
+*.npz
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/

@@ -1,0 +1,9 @@
+# YOLO veri seti tanımı (betikleri repo ana klasöründen çalıştırın)
+path: dataset
+train: train/images
+val: val/images
+test: test/images
+
+# Sınıf sayısı ve isimleri
+nc: 4
+names: ['mavi_kare', 'kirmizi_kare', 'mavi_altigen', 'kirmizi_ucgen']
